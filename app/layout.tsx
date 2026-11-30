@@ -1,4 +1,6 @@
 import './ui/global.css';
+import clsx from "clsx";
+import { inter } from './ui/fonts';
 
 export default function RootLayout({
   children,
@@ -7,7 +9,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className={clsx('antialiased', inter.className)}>{children}</body>
     </html>
   );
 }
